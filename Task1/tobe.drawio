@@ -1,0 +1,142 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.5 Chrome/126.0.6478.183 Electron/31.3.0 Safari/537.36" version="24.7.5">
+  <diagram name="Страница — 1" id="HWFA4MkOdV7giGHp_J8A">
+    <mxGraphModel dx="2110" dy="1238" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="5000" pageHeight="3000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="msn0k_ihCJ5b59mg006g-5" value="Домен Клиники" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="675" y="40" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-8" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="90" width="410" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-14" value="Работа с МИС" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="msn0k_ihCJ5b59mg006g-9" target="msn0k_ihCJ5b59mg006g-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-9" value="Веб интерфейс для врачей" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="545" y="115" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-10" value="Мед хранилище" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="735" y="115" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-34" value="События приемов" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="msn0k_ihCJ5b59mg006g-12" target="msn0k_ihCJ5b59mg006g-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-12" value="МИС микросервисы" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="645" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-15" value="AI домен" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="40" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-16" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1005" y="90" width="410" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-24" value="Управление моделями" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="msn0k_ihCJ5b59mg006g-18" target="msn0k_ihCJ5b59mg006g-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-18" value="Веб интерфейс для DS" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="115" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-19" value="Data product API" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="msn0k_ihCJ5b59mg006g-20" target="msn0k_ihCJ5b59mg006g-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-51" value="Мед. изображения" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="msn0k_ihCJ5b59mg006g-20" target="msn0k_ihCJ5b59mg006g-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-20" value="ИИ сервис анализа" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1045" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-25" value="Домен финтех" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="215" y="40" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-26" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="410" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-27" value="Доступ к сервисам" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" source="msn0k_ihCJ5b59mg006g-28" target="msn0k_ihCJ5b59mg006g-30" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-28" value="Веб интерфейс для клиентов банка" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="85" y="115" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-29" value="data product API" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="275" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-32" value="События платежей" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="msn0k_ihCJ5b59mg006g-30" target="msn0k_ihCJ5b59mg006g-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-53" value="Фин операции" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="msn0k_ihCJ5b59mg006g-30" target="msn0k_ihCJ5b59mg006g-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="205" y="230" />
+              <mxPoint x="645" y="230" />
+              <mxPoint x="645" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-30" value="финтех сервисы" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="85" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-31" value="event bus" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="185" y="500" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-35" value="Домен аналитики" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="840" y="410" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-36" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="460" width="550" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-50" value="Метаданные каталога" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="msn0k_ihCJ5b59mg006g-38" target="msn0k_ihCJ5b59mg006g-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-38" value="Каталог данных" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="605" y="485" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-49" value="Построение дашбордов" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="msn0k_ihCJ5b59mg006g-39" target="msn0k_ihCJ5b59mg006g-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-39" value="Портал самообслуживания" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="940" y="485" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-43" value="Агрегированные мед. метрики" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="msn0k_ihCJ5b59mg006g-40" target="msn0k_ihCJ5b59mg006g-19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="725" y="590" />
+              <mxPoint x="1300" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="msn0k_ihCJ5b59mg006g-40" target="msn0k_ihCJ5b59mg006g-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-54" value="Данные для отчетов" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="msn0k_ihCJ5b59mg006g-44">
+          <mxGeometry x="0.1941" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-46" value="События для аналитики" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="msn0k_ihCJ5b59mg006g-40" target="msn0k_ihCJ5b59mg006g-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-48" value="Фин. данные" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="msn0k_ihCJ5b59mg006g-40" target="msn0k_ihCJ5b59mg006g-29">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="635" y="560" />
+              <mxPoint x="335" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-40" value="Оперативное хранилище DOS" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="605" y="620" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-41" value="BI сервис" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="940" y="680" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="msn0k_ihCJ5b59mg006g-52" value="&lt;span style=&quot;font-weight: 600; color: rgb(249, 250, 251); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 16px; text-align: start; background-color: rgb(21, 21, 23);&quot;&gt;МИС&lt;/span&gt;&lt;span style=&quot;color: rgb(249, 250, 251); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 16px; text-align: start; background-color: rgb(21, 21, 23);&quot;&gt;&amp;nbsp;— это&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-weight: 600; color: rgb(249, 250, 251); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 16px; text-align: start; background-color: rgb(21, 21, 23);&quot;&gt;Медицинская Информационная Система&lt;/span&gt;&lt;span style=&quot;color: rgb(249, 250, 251); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 16px; text-align: start; background-color: rgb(21, 21, 23);&quot;&gt;.&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="200" y="840" width="390" height="70" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
